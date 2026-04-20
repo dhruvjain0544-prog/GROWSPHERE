@@ -1,0 +1,17 @@
+{
+  "name": "Growsphere Consulting",
+  "short_name": "Growsphere",
+  "description": "High-performance websites, AI systems, and launch-ready digital products for modern growth.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "/growsphere-mark.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
